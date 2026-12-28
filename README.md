@@ -28,17 +28,8 @@ python "student management information.py"
 
 Once the program starts, you will see the main menu:
 
-```text
-==============================
-Student Management System V10.0
-1. Add Student Information
-2.Delete Student Information
-3.Edit Student Information
-4.Query all student information
-0. Exit the system
-==============================
-Please enter the number corresponding to the function:
-```
+<img width="585" height="207" alt="image" src="https://github.com/user-attachments/assets/6087865d-9ab8-47ef-8c18-34393c28fab0" />
+
 
 Enter the number corresponding to the action you want to perform:
 
